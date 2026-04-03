@@ -1,0 +1,31 @@
+Almonds 1
+Apricot 1
+Avocado 1
+Banana 1
+Beetroot 1
+Blackberry 1
+Blueberry 1
+Cabbage white 1
+Caju seed 1
+Carrot 1
+Cauliflower 1
+Cherry 1
+Chestnut 1
+Corn 1
+Dates 1
+Eggplant 1
+Ginger 2
+Grape 1
+Guava 1
+Hazelnut 1
+Kiwi 1
+Mango 1
+Nut 1
+Onion Red 1
+Orange 1
+Papaya 1
+Pineapple 1
+Pistachio 1
+Pomegranate 1
+Potato Red 1
+Raspberry 1
